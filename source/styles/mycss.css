@@ -1,0 +1,168 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(90deg, #C8102E 0%, #000000 100%);
+}
+
+p {
+    color: #FFFFFF;
+}
+
+.nav-link {
+    color:#FFFFFF;
+}
+
+.nav-link:hover {
+    color: #FFFFFF;
+}
+
+.navbar-nav .nav-link.active {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    width: 50px;
+}
+
+.navbar-toggler {
+    background-color: #FFFFFF;
+}
+
+.sidebar {
+    color:#FFFFFF;
+    background: linear-gradient(270deg, #C8102E 0%, #000000 100%);
+    border-left: 4px solid #FFD700;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.card {
+    background: linear-gradient(270deg, #C8102E 0%, #000000 100%);
+    color: #FFFFFF;
+    border: 2px solid #FFD700;
+}
+
+.card a {
+    text-decoration: none;
+    color: #FFD700;
+}
+
+.slide-text,
+.footer-text {
+    color: #FFFFFF;
+    margin: auto auto;
+}
+
+footer,
+.btn-outline-primary {
+    background: linear-gradient(270deg, #C8102E 0%, #000000 100%);
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.btn-outline-primary:hover {
+    background-color: #C8102E;
+    color: #FFD700;
+}
+.media-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-anim {
+}
+
+body {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+.card-img-top {
+    height: auto;
+    max-height: 400px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.navbar {
+    background-color: #000000;
+    border-bottom: 3px solid #C8102E;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: #C8102E;
+    font-size: 1.5em;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.nav-link {
+    color: white;
+}
+
+.carousel {
+    background: #C8102E;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.carousel-indicators button {
+    background-color: #FFFFFF;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    opacity: 0.8;
+}
+
+#fan-btn {
+    background-color: #C8102E;
+    border: none;
+    font-size: 1.5rem;
+}
+
+#fan-btn:active {
+}
+
+.floating-heart {
+}
+
+.match-schedule h2 {
+    color: #C8102E;
+    font-size: 2.2rem;
+    border-bottom: 4px solid #C8102E;
+    padding-bottom: 15px;
+}
+
+.match-card {
+    border-top: 5px solid #C8102E;
+    background: #ffffff;
+}
+
+.info-cards .card {
+    background: linear-gradient(135deg, #C8102E 0%, #a00d24 100%);
+    color: white;
+}
+
+.info-cards .card a {
+    color: white;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #000;
+    color: white;
+}
+
+@media (max-width: 755px) {
+    .carousel-indicators {
+        display: none;
+    }
+}

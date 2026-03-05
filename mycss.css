@@ -1,0 +1,24 @@
+.card-img-top, .carousel-item img {
+    height: 200px;
+    object-fit: cover;
+    object-position: center 15%;
+}
+
+.img-salah, .img-alisson, .img-gakpo {
+    object-position: center 5%;
+}
+
+.img-wirtz {
+    object-position: center 0%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+.carousel-indicators button {
+    size: 100px;
+    width: 100px;
+    height: 100px;
+    background-color: #FFFFFF;
+}
